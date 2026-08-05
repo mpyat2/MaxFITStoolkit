@@ -60,9 +60,11 @@ def process_image(file_name, output_list, fwhm, n_sigma, peakmax, plot_image):
     
     # Detect stars
     # We removed the median. So, we must also fix peakmax
-    peakmax = peakmax - median
-    if peakmax <= 0:
-        raise ValueError("The specified PEAKMAX is lower than the background median")
+    # (only if peakmax > 0: default value = -1, so it is ignored)
+    if peakmax > 0:
+        peakmax = peakmax - median
+        if peakmax <= 0:
+            raise ValueError("The specified PEAKMAX is lower than the background median")
     daofind = DAOStarFinder(fwhm=fwhm, threshold=threshold, peakmax=peakmax if peakmax > 0 else None, exclude_border=True)
     sources = daofind(data_sub)
     
