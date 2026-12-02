@@ -2,9 +2,9 @@
 ; SEE THE DOCUMENTATION FOR DETAILS ON CREATING INNO SETUP SCRIPT FILES!
 
 #define MyAppName "FITS utils"
-#define MyAppVersion "1.1.8a"
+#define MyAppVersion "1.1.8b"
 #define MyAppPublisher "mpyat2@gmail.com"
-#define MyAppURL "https://sourceforge.net/projects/fits-command-line-utilities/"
+#define MyAppURL "https://github.com/mpyat2/MaxFITStoolkit/"
 #define MyAppExeName "HelloIRISFITS.exe"
 
 #define WIN64OR32ONLY
