@@ -12,6 +12,7 @@
         <CursorPos X="9" Y="267"/>
         <UsageCount Value="51"/>
         <Loaded Value="True"/>
+        <DefaultSyntaxHighlighter Value="Delphi"/>
       </Unit0>
       <Unit1>
         <Filename Value="convutils.pas"/>
@@ -27,6 +28,7 @@
         <Filename Value="..\UnitsFits\FITSUtils.pas"/>
         <EditorIndex Value="-1"/>
         <UsageCount Value="11"/>
+        <DefaultSyntaxHighlighter Value="Delphi"/>
       </Unit2>
       <Unit3>
         <Filename Value="..\UnitsFits\FITSUtils.inc"/>
