@@ -8,6 +8,8 @@
       <Unit0>
         <Filename Value="iconvfits.lpr"/>
         <IsPartOfProject Value="True"/>
+        <TopLine Value="244"/>
+        <CursorPos X="9" Y="267"/>
         <UsageCount Value="51"/>
         <Loaded Value="True"/>
       </Unit0>
@@ -23,12 +25,8 @@
       </Unit1>
       <Unit2>
         <Filename Value="..\UnitsFits\FITSUtils.pas"/>
-        <IsVisibleTab Value="True"/>
-        <EditorIndex Value="1"/>
-        <TopLine Value="615"/>
-        <CursorPos X="10" Y="629"/>
+        <EditorIndex Value="-1"/>
         <UsageCount Value="11"/>
-        <Loaded Value="True"/>
       </Unit2>
       <Unit3>
         <Filename Value="..\UnitsFits\FITSUtils.inc"/>
@@ -139,10 +137,12 @@
       <Unit17>
         <Filename Value="convutils2.pas"/>
         <UnitName Value="ConvUtils2"/>
-        <EditorIndex Value="-1"/>
-        <TopLine Value="61"/>
-        <CursorPos X="18" Y="93"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="7"/>
+        <CursorPos X="3" Y="26"/>
         <UsageCount Value="11"/>
+        <Loaded Value="True"/>
         <DefaultSyntaxHighlighter Value="Delphi"/>
       </Unit17>
       <Unit18>
@@ -152,7 +152,7 @@
         <DefaultSyntaxHighlighter Value="Delphi"/>
       </Unit18>
     </Units>
-    <JumpHistory Count="26" HistoryIndex="25">
+    <JumpHistory Count="28" HistoryIndex="27">
       <Position1>
         <Filename Value="iconvfits.lpr"/>
         <Caret Line="94" TopLine="70"/>
@@ -252,6 +252,13 @@
       <Position26>
         <Filename Value="iconvfits.lpr"/>
       </Position26>
+      <Position27>
+        <Filename Value="iconvfits.lpr"/>
+      </Position27>
+      <Position28>
+        <Filename Value="iconvfits.lpr"/>
+        <Caret Line="267" Column="9" TopLine="244"/>
+      </Position28>
     </JumpHistory>
     <RunParams>
       <FormatVersion Value="2"/>

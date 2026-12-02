@@ -264,7 +264,7 @@ begin
   SetLength(TempPixelArray, Length(PixelArray));
   Move(PixelArray[0], TempPixelArray[0], Length(PixelArray) * SizeOf(PixelArray[1]));
   Height := Length(PixelArray) div Width;
-  for I := 0 to Length(CosmeArray) do begin
+  for I := 0 to Length(CosmeArray) - 1 do begin
     if CosmeArray[I][2] = 0 then
       MakeLocalMedian(PixelArray, TempPixelArray, Width, Height, CosmeArray[I][0], CosmeArray[I][1])
     else
